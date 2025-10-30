@@ -133,5 +133,5 @@ streamlit run streamlit_app.py
 ## 👨‍💻 Project Info
 
 **Project Name**: EduAssist AI – Campus Knowledge Agent  
-**Authors**: Darshan 
+
 **Stack**: FastAPI, Streamlit, Supabase, Hugging Face, JWT
